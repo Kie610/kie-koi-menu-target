@@ -1,0 +1,17 @@
+{
+    "name": "com.kie.kie-koi-menu-target.Runtime",
+    "rootNamespace": "Kie.KoiMenuTarget",
+    "references": [
+        "VRC.SDK3A",
+        "VRC.SDKBase"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

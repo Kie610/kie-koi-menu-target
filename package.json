@@ -1,0 +1,20 @@
+{
+  "name": "com.kie.kie-koi-menu-target",
+  "displayName": "kieKoiMenuTarget",
+  "version": "0.1.0",
+  "description": "恋人つなぎギミック（KOI Connect）のメニューを好きな場所へ設置できるようにする NDMF プラグイン。",
+  "unity": "2022.3",
+  "license": "MIT",
+  "author": {
+    "name": "Kie",
+    "email": "64377537+Kie610@users.noreply.github.com",
+    "url": "https://github.com/Kie610"
+  },
+  "url": "https://github.com/Kie610/kie-koi-menu-target",
+  "changelogUrl": "https://github.com/Kie610/kie-koi-menu-target/blob/main/CHANGELOG.md",
+  "vpmDependencies": {
+    "com.vrchat.avatars": "^3.10.6",
+    "nadena.dev.ndmf": "^1.15.0",
+    "nadena.dev.modular-avatar": "^1.19.0"
+  }
+}
