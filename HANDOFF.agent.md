@@ -6,6 +6,7 @@ work_branch: main
 goal: 恋人つなぎギミック（KOI Connect）のメニューを、KOI の「更新」に影響されずに好きな場所へ設置する
 
 ## State
+- C: 2026-12-14 — 0.1.0 を公開。GitHub Release 0.1.0 (zip / unitypackage) と vpm-listing の index.json への収録を確認済み
 
 complete:
 - C: 0.1.0 の実装。`KoiMenuTarget` を入れ物そのものに置くと末尾、入れ物の子の空 GameObject に置くとその位置へ、ビルド中に MA Menu Install Target を作って KOI の Menu Installer を指す。NDMF Resolving で `com.takuho.koi` より前に実行する
@@ -30,9 +31,7 @@ not-run:
 
 ## Next
 
-- 検証用プローブは `../../avatar-dev/Assets/kieKoiMenuTargetDebug/`（配布物に含めない）。avatar-dev には KOI 1.0.1 を `Assets/匠歩/` へ取り込み済み。avatar-packages は MA 1.19.5・NDMF 1.15.3（2026-12-14 に ALCOM で更新、`vpm-manifest.json` は未コミット） blocked-by: none
-- kieAplMenuTarget の `IsMenuContainer` にも転送先を見ない同じ穴がある可能性 (未確認) blocked-by: none
-- git 初期化・コミット、GitHub リポジトリ作成・push、`Build Release`、vpm-listing の `source.json` 登録 blocked-by: 公開の同意
+- 検証用プローブは `../../avatar-dev/Assets/kieKoiMenuTargetDebug/`（配布物に含めない）。avatar-dev には KOI 1.0.1 を `Assets/匠歩/` へ取り込み済み。avatar-packages は MA 1.19.5・NDMF 1.15.3（2026-12-14 に ALCOM で更新、`vpm-manifest.json` はコミット済み） blocked-by: none
 
 ## Paths
 
